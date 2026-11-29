@@ -27,6 +27,7 @@ Evidencia:
 - Mejoras de accesibilidad: enlace para saltar al contenido, anuncios de estado/error, jerarquía de encabezados y tablas accesibles para los gráficos.
 - Preferencia de movimiento reducido e indicadores de foco visibles.
 - Gráficos cargados bajo demanda para reducir el bundle inicial de producción.
+- Metadatos SEO en español para resultados y vistas previas sociales; `robots.txt` permite rastrear el frontend y excluye `/api/`. No se declara canonical ni sitemap mientras no exista un dominio público verificado.
 
 Evidencia:
 
