@@ -8,6 +8,9 @@ Agents working on this project **must**:
 - Look for available **agent skills** in the directory:  
   `./.agents/skills`
 
+- For changes to the financial API-to-dashboard data flow, load the repo-specific skill:
+  `.skills/financial-dashboard-data-pipeline/SKILL.md`
+
 - Look for the **project memory bank** in:  
   `memory/memory-bank`  
   _(if the directory exists)_
