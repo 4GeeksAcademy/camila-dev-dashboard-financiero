@@ -27,6 +27,8 @@ Evidencia:
 - Mantener separacion entre logica de metricas y render de UI.
 - Mantener pruebas de endpoints y utilidades.
 - Mantener proxy local y alias de import en frontend.
+- Mantener un enlace de salto al contenido principal, foco visible, estados dinámicos anunciables y alternativas textuales a visualizaciones no textuales.
+- Respetar la preferencia del sistema por movimiento reducido.
 
 Evidencia:
 
@@ -34,6 +36,7 @@ Evidencia:
 - [preserve-metrics-ui-separation.md](../../.agents/rules/preserve-metrics-ui-separation.md)
 - [preserve-backend-frontend-tests.md](../../.agents/rules/preserve-backend-frontend-tests.md)
 - [preserve-dev-proxy-and-aliases.md](../../.agents/rules/preserve-dev-proxy-and-aliases.md)
+- [accessibility/SKILL.md](../../.agents/skills/accessibility/SKILL.md)
 
 ## Convenciones de calidad para PR
 

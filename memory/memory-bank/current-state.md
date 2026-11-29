@@ -24,6 +24,8 @@ Evidencia:
 - Grafico Income vs Outcome.
 - Grafico Profit Margin %.
 - Skeletons de carga y mensajes cuando no hay datos.
+- Mejoras de accesibilidad: enlace para saltar al contenido, anuncios de estado/error, jerarquía de encabezados y tablas accesibles para los gráficos.
+- Preferencia de movimiento reducido e indicadores de foco visibles.
 
 Evidencia:
 
@@ -31,6 +33,8 @@ Evidencia:
 - [frontend/src/components/dashboard/kpi-row.tsx](../../frontend/src/components/dashboard/kpi-row.tsx)
 - [frontend/src/components/dashboard/income-outcome-chart.tsx](../../frontend/src/components/dashboard/income-outcome-chart.tsx)
 - [frontend/src/components/dashboard/profit-percent-chart.tsx](../../frontend/src/components/dashboard/profit-percent-chart.tsx)
+- [frontend/src/index.css](../../frontend/src/index.css)
+- [frontend/index.html](../../frontend/index.html)
 
 ## Gaps conocidos
 
