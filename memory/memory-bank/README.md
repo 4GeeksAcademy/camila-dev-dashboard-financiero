@@ -13,6 +13,7 @@ Su funcion es reducir ambiguedad, acelerar onboarding y mantener decisiones docu
 - conventions.md: estandares de codigo y patrones de trabajo.
 - architecture-decisions.md: decisiones tecnicas relevantes y su impacto.
 - features.md: inventario funcional por area (backend y frontend).
+- progress.md: skills aplicadas, cambios verificados y su contexto.
 
 ## Como usar este memory bank
 
